@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input type="Number" id="idade" placeholder="Coloque sua idade">
+    <br/>
+    <br/>
+    <button onclick="idade()">Mostrar idade</button>
+
+    <p id="Resultado">Resultado da idade</p>
+
+    <script>
+        function idade(){
+            let idade = document.getElementById("idade").value;
+            document.getElementById("Resultado").innerText = "Sua idade é: "+ idade + " anos";
+        }
+    </script>
+</body>
+</html>

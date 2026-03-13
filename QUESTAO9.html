@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p id="texto">Este é um texto que pode aparecer ou desaparecer </p>
+    <button onclick="mostrarEsconder()">Mostrar/Esconder</button>
+
+    <script>
+        function mostrarEsconder(){
+            let texto= document.getElementById("texto");
+
+               if (texto.style.display === "none")  
+            {
+              texto.style.display = "block";
+            }
+               else 
+            {
+              texto.style.display = "none";
+            }
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+     <h1>Calculadora Soma</h1>
+    <input type="number" id="num1" placeholder="Numero 1">
+    <input type="number" id="num2" placeholder="Numero 2">
+    <br />
+    <br/>
+    <button onclick="soma()">Somar</button>
+    <h3>Resultado: <span id="Resultado">0</span></h3>
+
+    <script>
+        function pegarValores() {
+        let n1 = Number(document.getElementById("num1").value);
+        let n2 = Number(document.getElementById("num2").value);
+
+        return { n1, n2 };
+      }
+
+      function soma() {
+        let { n1, n2 } = pegarValores();
+        let soma = n1 + n2;
+        mostrarResultado(soma);
+      }
+        function mostrarResultado(valor) {
+        document.getElementById("Resultado").textContent = valor;
+      }
+       </script>
+</body>
+</html>

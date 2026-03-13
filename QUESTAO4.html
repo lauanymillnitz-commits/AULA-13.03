@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button onclick="contarClick()">Clique aqui</button>
+    <p id="Contador">Cliques: 0</p>
+
+    <script>
+        let cliques = 0;
+
+        function contarClick(){
+            cliques++;
+            document.getElementById("Contador").innerText = "Cliques: " + cliques;
+        }
+    </script>
+</body>
+</html>
